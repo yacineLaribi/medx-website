@@ -1,3 +1,4 @@
+import MascotClient from "./components/MascotClient";
 import type { Metadata } from "next";
 import { Raleway, Geist } from "next/font/google";
 import { Toaster } from "react-hot-toast";
@@ -33,10 +34,11 @@ export default function RootLayout({
   return (
     <html lang="en" className={cn("font-sans", geist.variable)}>
       <body className={`${raleway.variable} antialiased`} suppressHydrationWarning>
+
         <ErrorBoundary>
-          
           <Analytics />
         </ErrorBoundary>
+        <MascotClient />
         {children}
         <Toaster position="top-center" />
       </body>

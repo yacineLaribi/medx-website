@@ -7,7 +7,6 @@ import Navbar from "./components/navbar";
 import Fisrt from "./components/home";
 import Aec from "./components/Aec";
 import LogoLoop from "./components/LogoLoop";
-
 export default function Home() {
   return (
     <ErrorBoundary>
