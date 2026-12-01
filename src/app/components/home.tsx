@@ -64,7 +64,7 @@ export default function Hero() {
                 display: "block",
               }}
             >
-              MEDX2026
+              MEDX2027
             </span>
           </motion.div>
           
