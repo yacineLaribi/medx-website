@@ -28,7 +28,7 @@ export default function Hero() {
           <Image
             src="/medx/logo-2.png"
             alt="MEDX Logo"
-            width={600}
+            width={800}
             height={600}
             priority
             className="h-auto drop-shadow-[0_8px_16px_rgba(27,77,128,0.4)]"

@@ -12,7 +12,7 @@ export default function Register() {
                 </div>
         <div className="relative z-10">
           <Nav />
-          <Reg/>
+          <Regclose/>
           
         </div>
       </div>

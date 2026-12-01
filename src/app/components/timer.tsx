@@ -6,7 +6,7 @@ interface TimerProps {
   targetDate?: string;
 }
 
-export default function Timer({ targetDate = '2026-07-10T14:00:00' }: TimerProps) {
+export default function Timer({ targetDate = '2027-01-10T14:00:00' }: TimerProps) {
   const [timeLeft, setTimeLeft] = useState(0);
   const [hasMounted, setHasMounted] = useState(false);
 
