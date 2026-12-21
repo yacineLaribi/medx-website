@@ -200,7 +200,7 @@ export const LogoLoop = React.memo<LogoLoopProps>(
     speed = 120,
     direction = 'left',
     width = '100%',
-    logoHeight = 28,
+    logoHeight = 32,
     gap = 32,
     pauseOnHover,
     hoverSpeed,
@@ -345,7 +345,7 @@ export const LogoLoop = React.memo<LogoLoopProps>(
               '[image-rendering:-webkit-optimize-contrast]',
               'motion-reduce:transition-none',
               scaleOnHover &&
-                'transition-transform duration-300 ease-[cubic-bezier(0.4,0,0.2,1)] group-hover/item:scale-120'
+                'transition-transform duration-300 ease-[cubic-bezier(0.4,0,0.2,1)] group-hover/item:scale-130'
             )}
             src={(item as any).src}
             srcSet={(item as any).srcSet}

@@ -106,11 +106,22 @@ export default function Home() {
               <LogoLoop
                 logos={[
                   // { src: "/El_Bilad.png", alt: "EL BILAD" },
-                  { src: "/pathos.png", alt: "PATHOS" },
-                 
-                  { src: "/ch1.png", alt: "ch1" },
-                   { src: "/jow.svg", alt: "JOW" },
-                  { src: "/jilfm.png", alt: "JILFM" },
+                  { src: "/partners/initio.png", alt: "INITIO" },
+                  { src: "/partners/medunity.png", alt: "MEDUNITY" },
+                  { src: "/partners/lifeline.png", alt: "LIFE LINE" },
+                  { src: "/partners/tmr.png", alt: "TMR" },
+                  { src: "/partners/etincelle.png", alt: "ETINCELLE" },
+                  { src: "/partners/cirtamed.png", alt: "CIRTAMED" },
+                  { src: "/partners/qabas.png", alt: "QABAS" },
+                  { src: "/partners/csefm.png", alt: "CESFM" },
+                  { src: "/partners/nabdh.png", alt: "NABDH" },
+                  { src: "/partners/advitam.png", alt: "ADVITAM" },
+                  { src: "/partners/avveroes.png", alt: "AVVEROES" },
+                  { src: "/partners/newera.png", alt: "NEWERA" },
+
+
+
+
                 ]}
                 speed={100}
                 direction="right"

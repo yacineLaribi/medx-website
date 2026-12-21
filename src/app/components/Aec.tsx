@@ -158,27 +158,23 @@ export default function Aec() {
               }}
             >
               {[
-                "MEDX is a ",
-                "national medical surgical competition ",
-                "and the main activity in the ",
-                "summer university",
-                " of ",
-                "University of Oran 1 Ahmed Ben Bella",
-                ". Hosted at the ",
-                "Faculty of Medicine Oran",
-                ", it features challenging competitions including ",
-                "CLINIX",
-                " for clinical reasoning, ",
-                "SURGIX",
-                " for surgical practice challenges, and the ",
-                "WAHRAN GAME",
-                " cultural and historical challenge. Participants tackle ",
-                "real-world medical scenarios",
-                " and engaging activities across multiple venues in the beautiful city of ",
-                "Oran",
-                ", showcasing their skills, knowledge, and ",
-                "innovation",
-                " in medical science.",
+              "MEDX is a ",
+              "national medical-surgical competition",
+              " organized by the ",
+              "ZENITH Scientific Club",
+              ", hosted at the ",
+              "Faculty of Medicine — University of Oran 1 Ahmed Ben Bella",
+              ". Spanning ",
+              "CLINIX",
+              " (clinical reasoning CTF), ",
+              "SURGIX",
+              " (practical & simulation challenges), and ",
+              "WAHRAN GAME",
+              " (cultural route across Oran), it unites clinical-cycle delegations from Algerian medical faculties around ",
+              "real-world medical scenarios",
+              ", teamwork, and ",
+              "innovation",
+              ".",
               ].map((word, i) => (
                 <motion.span
                   key={i}
@@ -230,10 +226,10 @@ export default function Aec() {
             />
 
             {[
-              { number: 25, suffix: "+", label: "Teams", desc: "Solving challenges", accent: "#EB8317" },
-              { number: 200, suffix: "+", label: "Participants", desc: "Top medical talents", accent: "#BAD7E9" },
-              { number: 69, suffix: "", label: "Wilayas", desc: "National reach", accent: "#BAD7E9" },
-              { number: 6, suffix: "", label: "Days", desc: "To choose one winner", accent: "#EB8317" },
+              { number: 15, suffix: "", label: "Teams", desc: "Solving challenges", accent: "#EB8317" },
+              { number: 60, suffix: "+", label: "Participants", desc: "Top medical talents", accent: "#BAD7E9" },
+              { number: 15, suffix: "", label: "Faculties", desc: "National reach", accent: "#BAD7E9" },
+              { number: 4, suffix: "", label: "Days", desc: "To choose one winner", accent: "#EB8317" },
             ].map((stat, i) => (
               <motion.div
                 key={i}
