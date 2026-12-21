@@ -41,7 +41,7 @@ export default function Hero() {
           transition={{ duration: 0.8, delay: 0.1, ease: "easeOut" }}
           className="text-3xl sm:text-3xl md:text-4xl font-extrabold leading-tight tracking-tight bg-gradient-to-br from-[#F4F6FF] to-[#BAD7E9] bg-clip-text text-transparent drop-shadow-[0_4px_2px_rgba(27,77,128,0.6)] text-center w-[95vw] md:w-full max-w-[140%] mt-10"
         >
-          Where Students Become Doctors .
+         STEP INTO THE WHITE COAT .
         </motion.h1>
 
 
