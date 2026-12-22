@@ -43,7 +43,7 @@ export default function Home() {
               backgroundClip: "text",
             }}
           >
-            Our Sponsors
+            Our Supervisors
           </h2>
           <div className="w-16 h-1 bg-gradient-to-r from-transparent via-[#F3C623] to-transparent  rounded-full"></div>
 
@@ -55,15 +55,14 @@ export default function Home() {
               <LogoLoop
                 logos={[
                 
-                  { src: "/gam.webp", alt: "INPHAMEDIS" },
-                  { src: "/inphamedis.png", alt: "INPHAMEDIS" },
-                  { src: "/biopharm.png", alt: "INPHAMEDIS" },
-                  { src: "/arh.png", alt: "INPHAMEDIS" },
-                  { src: "/TALA.png", alt: "INPHAMEDIS" },
-                  { src: "/stitch.png", alt: "INPHAMEDIS" },
-                  { src: "/hamoud.svg", alt: "INPHAMEDIS" },
-                  { src: "/adichim.png", alt: "INPHAMEDIS" },
-                  { src: "/acs.jpg", alt: "INPHAMEDIS" },
+                  { src: "/sponsors/incubateur.png", alt: "Incuvateur" },
+                  { src: "/sponsors/univ-oran1.png", alt: "Univ Oran 1" },
+                  { src: "/sponsors/fac-med.png", alt: "Faculte medecine" },
+                  { src: "/sponsors/dou-senia.png", alt: "DOU Es-Senia" },
+                  { src: "/sponsors/dou-usto.png", alt: "DOU Bir-Eldjir" },
+                  { src: "/sponsors/dou-belgaid.png", alt: "DOU Belgaid" },
+                  { src: "/sponsors/ministere.png", alt: "Ministere" },
+
 
                 ]}
                 speed={100}
@@ -105,7 +104,6 @@ export default function Home() {
             <div className="relative z-10 w-full">
               <LogoLoop
                 logos={[
-                  // { src: "/El_Bilad.png", alt: "EL BILAD" },
                   { src: "/partners/initio.png", alt: "INITIO" },
                   { src: "/partners/medunity.png", alt: "MEDUNITY" },
                   { src: "/partners/lifeline.png", alt: "LIFE LINE" },
